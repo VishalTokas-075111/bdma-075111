@@ -26,7 +26,7 @@ python analyse.py
 
 1. [prepare.py](prepare.py) regenerates the raw exports, reads them back, audits, cleans and rechecks them. It replaces the bundled data and [audit log](results/audit.json) deterministically. Skip this step to analyse the supplied clean files directly.
 2. [analyse.py](analyse.py) connects locally on the default port, imports the two clean arrays with insert_many, runs counts, P1, P2 and independent checks, then prints and replaces [MongoDB results](results/mongodb.json) on success. It uses unique temporary collection names in `bdma_assignment2` and removes only those collections on exit. The account needs read, create, write and drop access there.
-3. For a different local port set MONGO_PORT. For Atlas keep MONGODB_URI in a private .env file and set it in the process environment. With Python 3.12 an alternative is to install python-dotenv and run the two commands below in place of the last analysis command. Never commit credentials. The supplied .gitignore excludes environment files, the virtual environment and node_modules. Keep those exclusions at repository root too.
+3. For a different local port set MONGO_PORT. For Atlas keep MONGODB_URI in a private .env file and set it in the process environment. With Python 3.12 an alternative is to install python-dotenv and run the two commands below in place of the last analysis command. Never commit credentials. The repository's .gitignore excludes environment files, the virtual environment and node_modules.
 
 ```sh
 python -m pip install python-dotenv
