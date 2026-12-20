@@ -8,7 +8,7 @@ In this simulated quarter, Network is the first queue to review for slow replies
 
 ## Reproduce the submission
 
-Place this folder beside `assignment1/` in the individual repository. The source is an original simulation of all tickets opened from 1 April through 30 June 2026. [Data and quality notes](DATA.md) explain generation, permission, field meanings and cleaning. Both raw and cleaned JSON arrays are included. No download or Uber data is required.
+This folder is `assignment2/` of the individual repository `bdma-075111`. The source is an original simulation of all tickets opened from 1 April through 30 June 2026. [Data and quality notes](DATA.md) explain generation, permission, field meanings and cleaning. Both raw and cleaned JSON arrays are included. 
 
 Use Python 3.12 and a running MongoDB server. Tested with MongoDB 7.0.14 and PyMongo 4.20.3. From the repository root run the following in a terminal.
 
