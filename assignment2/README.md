@@ -1,6 +1,6 @@
 # Assignment 2 | IT support desk decisions
 
-Individual submission · MongoDB · 15 marks · Deadline to be confirmed
+Individual submission · MongoDB · 15 marks 
 
 **Student** Vishal Tokas   **Roll number** 075111
 
