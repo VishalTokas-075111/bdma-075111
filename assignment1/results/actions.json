@@ -1,0 +1,67 @@
+[
+  {
+    "row": 2,
+    "order": "O0002",
+    "action": "Convert digit string to integer quantity"
+  },
+  {
+    "row": 3,
+    "order": "O0003",
+    "action": "Standardise ' collected ' to Collected"
+  },
+  {
+    "row": 4,
+    "order": "O0004",
+    "action": "Standardise 'Canceled' to Cancelled"
+  },
+  {
+    "row": 5,
+    "order": "O0005",
+    "action": "Parse declared DD/MM/YYYY export as ISO"
+  },
+  {
+    "row": 6,
+    "order": "O0006",
+    "action": "Quarantine: non-ISO or invalid day"
+  },
+  {
+    "row": 7,
+    "order": "O0007",
+    "action": "Quarantine: missing or null"
+  },
+  {
+    "row": 8,
+    "order": "O0008",
+    "action": "Quarantine: unknown customer"
+  },
+  {
+    "row": 9,
+    "order": "O0009",
+    "action": "Quarantine: unknown SKU"
+  },
+  {
+    "row": 10,
+    "order": "O0010",
+    "action": "Quarantine: quantity outside 1-50"
+  },
+  {
+    "row": 11,
+    "order": "O0011",
+    "action": "Recompute total from complete lines: 127 -> 112"
+  },
+  {
+    "row": 12,
+    "order": "O0012",
+    "action": "Recompute total from complete lines: None -> 508"
+  },
+  {
+    "row": 120,
+    "order": "O0120",
+    "action": "Retain verified club bulk purchase within limit"
+  },
+  {
+    "row": 361,
+    "order": "O0001",
+    "action": "Remove exact repeat of first export row"
+  }
+]

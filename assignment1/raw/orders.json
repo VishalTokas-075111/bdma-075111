@@ -1,0 +1,7790 @@
+[
+  {
+    "_id": "O0001",
+    "customer": "C019",
+    "ordered": "2026-04-01",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 38
+      }
+    ],
+    "total": 190
+  },
+  {
+    "_id": "O0002",
+    "customer": "C060",
+    "ordered": "2026-04-01",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": "2",
+        "price": 13
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 38
+      }
+    ],
+    "total": 102
+  },
+  {
+    "_id": "O0003",
+    "customer": "C032",
+    "ordered": "2026-04-01",
+    "status": " collected ",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 28
+      },
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 38
+      }
+    ],
+    "total": 180
+  },
+  {
+    "_id": "O0004",
+    "customer": "C015",
+    "ordered": "2026-04-01",
+    "status": "Canceled",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 63
+      }
+    ],
+    "total": 126
+  },
+  {
+    "_id": "O0005",
+    "customer": "C045",
+    "ordered": "01/04/2026",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 13
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 33
+      },
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 118
+      }
+    ],
+    "total": 695
+  },
+  {
+    "_id": "O0006",
+    "customer": "C053",
+    "ordered": "2026-04-31",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 6
+      }
+    ],
+    "total": 6
+  },
+  {
+    "_id": "O0007",
+    "ordered": "2026-04-01",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 118
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 13
+      }
+    ],
+    "total": 419
+  },
+  {
+    "_id": "O0008",
+    "customer": "C999",
+    "ordered": "2026-04-01",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 118
+      }
+    ],
+    "total": 590
+  },
+  {
+    "_id": "O0009",
+    "customer": "C009",
+    "ordered": "2026-04-01",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P99",
+        "qty": 2,
+        "price": 6
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 33
+      },
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 38
+      },
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 118
+      }
+    ],
+    "total": 891
+  },
+  {
+    "_id": "O0010",
+    "customer": "C026",
+    "ordered": "2026-04-01",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 0,
+        "price": 23
+      }
+    ],
+    "total": 69
+  },
+  {
+    "_id": "O0011",
+    "customer": "C050",
+    "ordered": "2026-04-01",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 28
+      }
+    ],
+    "total": 127
+  },
+  {
+    "_id": "O0012",
+    "customer": "C057",
+    "ordered": "2026-04-01",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 63
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 28
+      },
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 118
+      }
+    ],
+    "total": null
+  },
+  {
+    "_id": "O0013",
+    "customer": "C029",
+    "ordered": "2026-04-02",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 6
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 63
+      }
+    ],
+    "total": 207
+  },
+  {
+    "_id": "O0014",
+    "customer": "C055",
+    "ordered": "2026-04-02",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 118
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 13
+      }
+    ],
+    "total": 183
+  },
+  {
+    "_id": "O0015",
+    "customer": "C058",
+    "ordered": "2026-04-02",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 33
+      },
+      {
+        "sku": "P08",
+        "qty": 5,
+        "price": 23
+      }
+    ],
+    "total": 247
+  },
+  {
+    "_id": "O0016",
+    "customer": "C035",
+    "ordered": "2026-04-02",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 28
+      }
+    ],
+    "total": 140
+  },
+  {
+    "_id": "O0017",
+    "customer": "C007",
+    "ordered": "2026-04-02",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 6
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 23
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 28
+      }
+    ],
+    "total": 131
+  },
+  {
+    "_id": "O0018",
+    "customer": "C005",
+    "ordered": "2026-04-02",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 6
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 28
+      }
+    ],
+    "total": 34
+  },
+  {
+    "_id": "O0019",
+    "customer": "C050",
+    "ordered": "2026-04-02",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 13
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 23
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 63
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 33
+      }
+    ],
+    "total": 578
+  },
+  {
+    "_id": "O0020",
+    "customer": "C016",
+    "ordered": "2026-04-02",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 28
+      }
+    ],
+    "total": 28
+  },
+  {
+    "_id": "O0021",
+    "customer": "C010",
+    "ordered": "2026-04-02",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 38
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 6
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 63
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 33
+      }
+    ],
+    "total": 644
+  },
+  {
+    "_id": "O0022",
+    "customer": "C017",
+    "ordered": "2026-04-02",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 63
+      },
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 118
+      }
+    ],
+    "total": 417
+  },
+  {
+    "_id": "O0023",
+    "customer": "C004",
+    "ordered": "2026-04-02",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 28
+      }
+    ],
+    "total": 140
+  },
+  {
+    "_id": "O0024",
+    "customer": "C032",
+    "ordered": "2026-04-02",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 28
+      }
+    ],
+    "total": 112
+  },
+  {
+    "_id": "O0025",
+    "customer": "C004",
+    "ordered": "2026-04-03",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 6
+      }
+    ],
+    "total": 24
+  },
+  {
+    "_id": "O0026",
+    "customer": "C058",
+    "ordered": "2026-04-03",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 28
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 6
+      }
+    ],
+    "total": 68
+  },
+  {
+    "_id": "O0027",
+    "customer": "C024",
+    "ordered": "2026-04-03",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 38
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 33
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 23
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 118
+      }
+    ],
+    "total": 424
+  },
+  {
+    "_id": "O0028",
+    "customer": "C056",
+    "ordered": "2026-04-03",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 6
+      }
+    ],
+    "total": 6
+  },
+  {
+    "_id": "O0029",
+    "customer": "C037",
+    "ordered": "2026-04-03",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 118
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 13
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 38
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 23
+      }
+    ],
+    "total": 500
+  },
+  {
+    "_id": "O0030",
+    "customer": "C009",
+    "ordered": "2026-04-03",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 38
+      }
+    ],
+    "total": 114
+  },
+  {
+    "_id": "O0031",
+    "customer": "C027",
+    "ordered": "2026-04-03",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 118
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 28
+      }
+    ],
+    "total": 500
+  },
+  {
+    "_id": "O0032",
+    "customer": "C033",
+    "ordered": "2026-04-03",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 23
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 13
+      }
+    ],
+    "total": 62
+  },
+  {
+    "_id": "O0033",
+    "customer": "C058",
+    "ordered": "2026-04-03",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 118
+      }
+    ],
+    "total": 354
+  },
+  {
+    "_id": "O0034",
+    "customer": "C012",
+    "ordered": "2026-04-03",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 63
+      }
+    ],
+    "total": 189
+  },
+  {
+    "_id": "O0035",
+    "customer": "C007",
+    "ordered": "2026-04-03",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 28
+      }
+    ],
+    "total": 84
+  },
+  {
+    "_id": "O0036",
+    "customer": "C019",
+    "ordered": "2026-04-03",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 6
+      }
+    ],
+    "total": 6
+  },
+  {
+    "_id": "O0037",
+    "customer": "C027",
+    "ordered": "2026-04-04",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 33
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 28
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 6
+      }
+    ],
+    "total": 217
+  },
+  {
+    "_id": "O0038",
+    "customer": "C036",
+    "ordered": "2026-04-04",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 38
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 13
+      }
+    ],
+    "total": 102
+  },
+  {
+    "_id": "O0039",
+    "customer": "C059",
+    "ordered": "2026-04-04",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 63
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 118
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 23
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 6
+      }
+    ],
+    "total": 420
+  },
+  {
+    "_id": "O0040",
+    "customer": "C024",
+    "ordered": "2026-04-04",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 13
+      },
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 28
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 33
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 23
+      }
+    ],
+    "total": 342
+  },
+  {
+    "_id": "O0041",
+    "customer": "C044",
+    "ordered": "2026-04-04",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 23
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 118
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 6
+      }
+    ],
+    "total": 570
+  },
+  {
+    "_id": "O0042",
+    "customer": "C050",
+    "ordered": "2026-04-04",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 13
+      }
+    ],
+    "total": 26
+  },
+  {
+    "_id": "O0043",
+    "customer": "C016",
+    "ordered": "2026-04-04",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 63
+      }
+    ],
+    "total": 252
+  },
+  {
+    "_id": "O0044",
+    "customer": "C048",
+    "ordered": "2026-04-04",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 63
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 38
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 33
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 28
+      }
+    ],
+    "total": 448
+  },
+  {
+    "_id": "O0045",
+    "customer": "C018",
+    "ordered": "2026-04-04",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 33
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 63
+      }
+    ],
+    "total": 447
+  },
+  {
+    "_id": "O0046",
+    "customer": "C054",
+    "ordered": "2026-04-04",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 28
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 6
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 13
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 63
+      }
+    ],
+    "total": 399
+  },
+  {
+    "_id": "O0047",
+    "customer": "C018",
+    "ordered": "2026-04-04",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 13
+      }
+    ],
+    "total": 65
+  },
+  {
+    "_id": "O0048",
+    "customer": "C049",
+    "ordered": "2026-04-04",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 23
+      }
+    ],
+    "total": 92
+  },
+  {
+    "_id": "O0049",
+    "customer": "C026",
+    "ordered": "2026-04-05",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 38
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 6
+      }
+    ],
+    "total": 182
+  },
+  {
+    "_id": "O0050",
+    "customer": "C028",
+    "ordered": "2026-04-05",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 63
+      },
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 118
+      }
+    ],
+    "total": 606
+  },
+  {
+    "_id": "O0051",
+    "customer": "C012",
+    "ordered": "2026-04-05",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 38
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 63
+      },
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 23
+      }
+    ],
+    "total": 376
+  },
+  {
+    "_id": "O0052",
+    "customer": "C028",
+    "ordered": "2026-04-05",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 118
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 63
+      }
+    ],
+    "total": 244
+  },
+  {
+    "_id": "O0053",
+    "customer": "C035",
+    "ordered": "2026-04-05",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 33
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 13
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 38
+      }
+    ],
+    "total": 254
+  },
+  {
+    "_id": "O0054",
+    "customer": "C002",
+    "ordered": "2026-04-05",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 63
+      },
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 23
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 118
+      },
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 28
+      }
+    ],
+    "total": 316
+  },
+  {
+    "_id": "O0055",
+    "customer": "C047",
+    "ordered": "2026-04-05",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 38
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 13
+      },
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 118
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 28
+      }
+    ],
+    "total": 837
+  },
+  {
+    "_id": "O0056",
+    "customer": "C010",
+    "ordered": "2026-04-05",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 38
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 33
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 13
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 63
+      }
+    ],
+    "total": 487
+  },
+  {
+    "_id": "O0057",
+    "customer": "C005",
+    "ordered": "2026-04-05",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 6
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 38
+      }
+    ],
+    "total": 106
+  },
+  {
+    "_id": "O0058",
+    "customer": "C041",
+    "ordered": "2026-04-05",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 38
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 6
+      }
+    ],
+    "total": 138
+  },
+  {
+    "_id": "O0059",
+    "customer": "C048",
+    "ordered": "2026-04-05",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 28
+      },
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 23
+      }
+    ],
+    "total": 135
+  },
+  {
+    "_id": "O0060",
+    "customer": "C049",
+    "ordered": "2026-04-05",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 13
+      },
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 23
+      }
+    ],
+    "total": 62
+  },
+  {
+    "_id": "O0061",
+    "customer": "C053",
+    "ordered": "2026-04-06",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 38
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 63
+      }
+    ],
+    "total": 240
+  },
+  {
+    "_id": "O0062",
+    "customer": "C059",
+    "ordered": "2026-04-06",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 13
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 33
+      },
+      {
+        "sku": "P08",
+        "qty": 5,
+        "price": 23
+      }
+    ],
+    "total": 312
+  },
+  {
+    "_id": "O0063",
+    "customer": "C033",
+    "ordered": "2026-04-06",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 6
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 63
+      }
+    ],
+    "total": 345
+  },
+  {
+    "_id": "O0064",
+    "customer": "C045",
+    "ordered": "2026-04-06",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 63
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 33
+      },
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 118
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 23
+      }
+    ],
+    "total": 618
+  },
+  {
+    "_id": "O0065",
+    "customer": "C058",
+    "ordered": "2026-04-06",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 28
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 13
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 38
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 6
+      }
+    ],
+    "total": 164
+  },
+  {
+    "_id": "O0066",
+    "customer": "C040",
+    "ordered": "2026-04-06",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 6
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 13
+      }
+    ],
+    "total": 71
+  },
+  {
+    "_id": "O0067",
+    "customer": "C032",
+    "ordered": "2026-04-06",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 38
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 28
+      },
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 13
+      }
+    ],
+    "total": 222
+  },
+  {
+    "_id": "O0068",
+    "customer": "C017",
+    "ordered": "2026-04-06",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 28
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 13
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 33
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 6
+      }
+    ],
+    "total": 282
+  },
+  {
+    "_id": "O0069",
+    "customer": "C018",
+    "ordered": "2026-04-06",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 63
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 13
+      }
+    ],
+    "total": 265
+  },
+  {
+    "_id": "O0070",
+    "customer": "C050",
+    "ordered": "2026-04-06",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 6
+      }
+    ],
+    "total": 30
+  },
+  {
+    "_id": "O0071",
+    "customer": "C029",
+    "ordered": "2026-04-06",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 13
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 118
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 23
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 38
+      }
+    ],
+    "total": 315
+  },
+  {
+    "_id": "O0072",
+    "customer": "C003",
+    "ordered": "2026-04-06",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 38
+      },
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 28
+      }
+    ],
+    "total": 292
+  },
+  {
+    "_id": "O0073",
+    "customer": "C037",
+    "ordered": "2026-04-07",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 28
+      }
+    ],
+    "total": 84
+  },
+  {
+    "_id": "O0074",
+    "customer": "C045",
+    "ordered": "2026-04-07",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 13
+      }
+    ],
+    "total": 26
+  },
+  {
+    "_id": "O0075",
+    "customer": "C034",
+    "ordered": "2026-04-07",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 33
+      }
+    ],
+    "total": 99
+  },
+  {
+    "_id": "O0076",
+    "customer": "C038",
+    "ordered": "2026-04-07",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 118
+      }
+    ],
+    "total": 354
+  },
+  {
+    "_id": "O0077",
+    "customer": "C052",
+    "ordered": "2026-04-07",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 6
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 63
+      },
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 38
+      }
+    ],
+    "total": 391
+  },
+  {
+    "_id": "O0078",
+    "customer": "C026",
+    "ordered": "2026-04-07",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 28
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 63
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 118
+      }
+    ],
+    "total": 626
+  },
+  {
+    "_id": "O0079",
+    "customer": "C054",
+    "ordered": "2026-04-07",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 118
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 13
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 33
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 63
+      }
+    ],
+    "total": 816
+  },
+  {
+    "_id": "O0080",
+    "customer": "C006",
+    "ordered": "2026-04-07",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 23
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 33
+      }
+    ],
+    "total": 79
+  },
+  {
+    "_id": "O0081",
+    "customer": "C012",
+    "ordered": "2026-04-07",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 38
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 28
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 6
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 23
+      }
+    ],
+    "total": 180
+  },
+  {
+    "_id": "O0082",
+    "customer": "C038",
+    "ordered": "2026-04-07",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 38
+      }
+    ],
+    "total": 114
+  },
+  {
+    "_id": "O0083",
+    "customer": "C029",
+    "ordered": "2026-04-07",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 28
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 13
+      }
+    ],
+    "total": 125
+  },
+  {
+    "_id": "O0084",
+    "customer": "C002",
+    "ordered": "2026-04-07",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 6
+      }
+    ],
+    "total": 30
+  },
+  {
+    "_id": "O0085",
+    "customer": "C056",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      }
+    ],
+    "total": 345
+  },
+  {
+    "_id": "O0086",
+    "customer": "C037",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      }
+    ],
+    "total": 202
+  },
+  {
+    "_id": "O0087",
+    "customer": "C039",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      }
+    ],
+    "total": 440
+  },
+  {
+    "_id": "O0088",
+    "customer": "C008",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      }
+    ],
+    "total": 310
+  },
+  {
+    "_id": "O0089",
+    "customer": "C045",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 110
+  },
+  {
+    "_id": "O0090",
+    "customer": "C040",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      }
+    ],
+    "total": 185
+  },
+  {
+    "_id": "O0091",
+    "customer": "C023",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      }
+    ],
+    "total": 290
+  },
+  {
+    "_id": "O0092",
+    "customer": "C011",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      }
+    ],
+    "total": 340
+  },
+  {
+    "_id": "O0093",
+    "customer": "C010",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      }
+    ],
+    "total": 475
+  },
+  {
+    "_id": "O0094",
+    "customer": "C022",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      }
+    ],
+    "total": 275
+  },
+  {
+    "_id": "O0095",
+    "customer": "C016",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      },
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      }
+    ],
+    "total": 465
+  },
+  {
+    "_id": "O0096",
+    "customer": "C005",
+    "ordered": "2026-04-08",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      }
+    ],
+    "total": 470
+  },
+  {
+    "_id": "O0097",
+    "customer": "C024",
+    "ordered": "2026-04-09",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 170
+  },
+  {
+    "_id": "O0098",
+    "customer": "C003",
+    "ordered": "2026-04-09",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 175
+  },
+  {
+    "_id": "O0099",
+    "customer": "C020",
+    "ordered": "2026-04-09",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      }
+    ],
+    "total": 265
+  },
+  {
+    "_id": "O0100",
+    "customer": "C042",
+    "ordered": "2026-04-09",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 280
+  },
+  {
+    "_id": "O0101",
+    "customer": "C008",
+    "ordered": "2026-04-09",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      }
+    ],
+    "total": 504
+  },
+  {
+    "_id": "O0102",
+    "customer": "C052",
+    "ordered": "2026-04-09",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      }
+    ],
+    "total": 60
+  },
+  {
+    "_id": "O0103",
+    "customer": "C057",
+    "ordered": "2026-04-09",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      }
+    ],
+    "total": 65
+  },
+  {
+    "_id": "O0104",
+    "customer": "C023",
+    "ordered": "2026-04-09",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      }
+    ],
+    "total": 220
+  },
+  {
+    "_id": "O0105",
+    "customer": "C031",
+    "ordered": "2026-04-09",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      }
+    ],
+    "total": 40
+  },
+  {
+    "_id": "O0106",
+    "customer": "C027",
+    "ordered": "2026-04-09",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      }
+    ],
+    "total": 525
+  },
+  {
+    "_id": "O0107",
+    "customer": "C042",
+    "ordered": "2026-04-09",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      }
+    ],
+    "total": 60
+  },
+  {
+    "_id": "O0108",
+    "customer": "C050",
+    "ordered": "2026-04-09",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 518
+  },
+  {
+    "_id": "O0109",
+    "customer": "C014",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      }
+    ],
+    "total": 505
+  },
+  {
+    "_id": "O0110",
+    "customer": "C022",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      }
+    ],
+    "total": 338
+  },
+  {
+    "_id": "O0111",
+    "customer": "C052",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      },
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      }
+    ],
+    "total": 830
+  },
+  {
+    "_id": "O0112",
+    "customer": "C055",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      }
+    ],
+    "total": 335
+  },
+  {
+    "_id": "O0113",
+    "customer": "C007",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      }
+    ],
+    "total": 235
+  },
+  {
+    "_id": "O0114",
+    "customer": "C002",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      }
+    ],
+    "total": 418
+  },
+  {
+    "_id": "O0115",
+    "customer": "C052",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      }
+    ],
+    "total": 70
+  },
+  {
+    "_id": "O0116",
+    "customer": "C054",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      }
+    ],
+    "total": 413
+  },
+  {
+    "_id": "O0117",
+    "customer": "C037",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      }
+    ],
+    "total": 300
+  },
+  {
+    "_id": "O0118",
+    "customer": "C005",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      }
+    ],
+    "total": 25
+  },
+  {
+    "_id": "O0119",
+    "customer": "C040",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      }
+    ],
+    "total": 80
+  },
+  {
+    "_id": "O0120",
+    "customer": "C060",
+    "ordered": "2026-04-10",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 40,
+        "price": 65
+      }
+    ],
+    "total": 2600
+  },
+  {
+    "_id": "O0121",
+    "customer": "C040",
+    "ordered": "2026-04-11",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      }
+    ],
+    "total": 32
+  },
+  {
+    "_id": "O0122",
+    "customer": "C057",
+    "ordered": "2026-04-11",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      }
+    ],
+    "total": 440
+  },
+  {
+    "_id": "O0123",
+    "customer": "C022",
+    "ordered": "2026-04-11",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      }
+    ],
+    "total": 149
+  },
+  {
+    "_id": "O0124",
+    "customer": "C016",
+    "ordered": "2026-04-11",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      }
+    ],
+    "total": 240
+  },
+  {
+    "_id": "O0125",
+    "customer": "C041",
+    "ordered": "2026-04-11",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      }
+    ],
+    "total": 325
+  },
+  {
+    "_id": "O0126",
+    "customer": "C013",
+    "ordered": "2026-04-11",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      }
+    ],
+    "total": 170
+  },
+  {
+    "_id": "O0127",
+    "customer": "C031",
+    "ordered": "2026-04-11",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 40
+      }
+    ],
+    "total": 768
+  },
+  {
+    "_id": "O0128",
+    "customer": "C048",
+    "ordered": "2026-04-11",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      }
+    ],
+    "total": 113
+  },
+  {
+    "_id": "O0129",
+    "customer": "C027",
+    "ordered": "2026-04-11",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      }
+    ],
+    "total": 320
+  },
+  {
+    "_id": "O0130",
+    "customer": "C015",
+    "ordered": "2026-04-11",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      }
+    ],
+    "total": 360
+  },
+  {
+    "_id": "O0131",
+    "customer": "C029",
+    "ordered": "2026-04-11",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 40
+      }
+    ],
+    "total": 295
+  },
+  {
+    "_id": "O0132",
+    "customer": "C054",
+    "ordered": "2026-04-11",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      }
+    ],
+    "total": 600
+  },
+  {
+    "_id": "O0133",
+    "customer": "C020",
+    "ordered": "2026-04-12",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      }
+    ],
+    "total": 240
+  },
+  {
+    "_id": "O0134",
+    "customer": "C015",
+    "ordered": "2026-04-12",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 625
+  },
+  {
+    "_id": "O0135",
+    "customer": "C015",
+    "ordered": "2026-04-12",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      }
+    ],
+    "total": 110
+  },
+  {
+    "_id": "O0136",
+    "customer": "C034",
+    "ordered": "2026-04-12",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      }
+    ],
+    "total": 144
+  },
+  {
+    "_id": "O0137",
+    "customer": "C007",
+    "ordered": "2026-04-12",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      },
+      {
+        "sku": "P08",
+        "qty": 5,
+        "price": 25
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      }
+    ],
+    "total": 415
+  },
+  {
+    "_id": "O0138",
+    "customer": "C032",
+    "ordered": "2026-04-12",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      }
+    ],
+    "total": 644
+  },
+  {
+    "_id": "O0139",
+    "customer": "C034",
+    "ordered": "2026-04-12",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      }
+    ],
+    "total": 169
+  },
+  {
+    "_id": "O0140",
+    "customer": "C041",
+    "ordered": "2026-04-12",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 400
+  },
+  {
+    "_id": "O0141",
+    "customer": "C017",
+    "ordered": "2026-04-12",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 5,
+        "price": 25
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      }
+    ],
+    "total": 305
+  },
+  {
+    "_id": "O0142",
+    "customer": "C002",
+    "ordered": "2026-04-12",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      }
+    ],
+    "total": 183
+  },
+  {
+    "_id": "O0143",
+    "customer": "C014",
+    "ordered": "2026-04-12",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 40
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      },
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      }
+    ],
+    "total": 510
+  },
+  {
+    "_id": "O0144",
+    "customer": "C011",
+    "ordered": "2026-04-12",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      }
+    ],
+    "total": 545
+  },
+  {
+    "_id": "O0145",
+    "customer": "C037",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      }
+    ],
+    "total": 130
+  },
+  {
+    "_id": "O0146",
+    "customer": "C016",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      }
+    ],
+    "total": 120
+  },
+  {
+    "_id": "O0147",
+    "customer": "C050",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      }
+    ],
+    "total": 360
+  },
+  {
+    "_id": "O0148",
+    "customer": "C032",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      }
+    ],
+    "total": 360
+  },
+  {
+    "_id": "O0149",
+    "customer": "C042",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      }
+    ],
+    "total": 195
+  },
+  {
+    "_id": "O0150",
+    "customer": "C038",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 540
+  },
+  {
+    "_id": "O0151",
+    "customer": "C050",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      }
+    ],
+    "total": 270
+  },
+  {
+    "_id": "O0152",
+    "customer": "C021",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      },
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      }
+    ],
+    "total": 485
+  },
+  {
+    "_id": "O0153",
+    "customer": "C034",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      }
+    ],
+    "total": 525
+  },
+  {
+    "_id": "O0154",
+    "customer": "C033",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      }
+    ],
+    "total": 80
+  },
+  {
+    "_id": "O0155",
+    "customer": "C054",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 175
+  },
+  {
+    "_id": "O0156",
+    "customer": "C003",
+    "ordered": "2026-04-13",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      }
+    ],
+    "total": 166
+  },
+  {
+    "_id": "O0157",
+    "customer": "C036",
+    "ordered": "2026-04-14",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      }
+    ],
+    "total": 105
+  },
+  {
+    "_id": "O0158",
+    "customer": "C033",
+    "ordered": "2026-04-14",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      }
+    ],
+    "total": 260
+  },
+  {
+    "_id": "O0159",
+    "customer": "C054",
+    "ordered": "2026-04-14",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 40
+      },
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      }
+    ],
+    "total": 520
+  },
+  {
+    "_id": "O0160",
+    "customer": "C024",
+    "ordered": "2026-04-14",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      }
+    ],
+    "total": 360
+  },
+  {
+    "_id": "O0161",
+    "customer": "C024",
+    "ordered": "2026-04-14",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      }
+    ],
+    "total": 357
+  },
+  {
+    "_id": "O0162",
+    "customer": "C050",
+    "ordered": "2026-04-14",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 40
+      },
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 720
+  },
+  {
+    "_id": "O0163",
+    "customer": "C007",
+    "ordered": "2026-04-14",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      }
+    ],
+    "total": 168
+  },
+  {
+    "_id": "O0164",
+    "customer": "C057",
+    "ordered": "2026-04-14",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      }
+    ],
+    "total": 443
+  },
+  {
+    "_id": "O0165",
+    "customer": "C034",
+    "ordered": "2026-04-14",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      }
+    ],
+    "total": 70
+  },
+  {
+    "_id": "O0166",
+    "customer": "C060",
+    "ordered": "2026-04-14",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      }
+    ],
+    "total": 376
+  },
+  {
+    "_id": "O0167",
+    "customer": "C015",
+    "ordered": "2026-04-14",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      }
+    ],
+    "total": 120
+  },
+  {
+    "_id": "O0168",
+    "customer": "C007",
+    "ordered": "2026-04-14",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      }
+    ],
+    "total": 595
+  },
+  {
+    "_id": "O0169",
+    "customer": "C003",
+    "ordered": "2026-04-15",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      }
+    ],
+    "total": 321
+  },
+  {
+    "_id": "O0170",
+    "customer": "C002",
+    "ordered": "2026-04-15",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      }
+    ],
+    "total": 450
+  },
+  {
+    "_id": "O0171",
+    "customer": "C017",
+    "ordered": "2026-04-15",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      },
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      }
+    ],
+    "total": 236
+  },
+  {
+    "_id": "O0172",
+    "customer": "C044",
+    "ordered": "2026-04-15",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      }
+    ],
+    "total": 165
+  },
+  {
+    "_id": "O0173",
+    "customer": "C033",
+    "ordered": "2026-04-15",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      },
+      {
+        "sku": "P08",
+        "qty": 5,
+        "price": 25
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      }
+    ],
+    "total": 556
+  },
+  {
+    "_id": "O0174",
+    "customer": "C018",
+    "ordered": "2026-04-15",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      }
+    ],
+    "total": 410
+  },
+  {
+    "_id": "O0175",
+    "customer": "C045",
+    "ordered": "2026-04-15",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      },
+      {
+        "sku": "P08",
+        "qty": 5,
+        "price": 25
+      }
+    ],
+    "total": 757
+  },
+  {
+    "_id": "O0176",
+    "customer": "C014",
+    "ordered": "2026-04-15",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 70
+  },
+  {
+    "_id": "O0177",
+    "customer": "C016",
+    "ordered": "2026-04-15",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      }
+    ],
+    "total": 100
+  },
+  {
+    "_id": "O0178",
+    "customer": "C005",
+    "ordered": "2026-04-15",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      },
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      }
+    ],
+    "total": 894
+  },
+  {
+    "_id": "O0179",
+    "customer": "C012",
+    "ordered": "2026-04-15",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      },
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      }
+    ],
+    "total": 785
+  },
+  {
+    "_id": "O0180",
+    "customer": "C017",
+    "ordered": "2026-04-15",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      }
+    ],
+    "total": 25
+  },
+  {
+    "_id": "O0181",
+    "customer": "C023",
+    "ordered": "2026-04-16",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      }
+    ],
+    "total": 120
+  },
+  {
+    "_id": "O0182",
+    "customer": "C058",
+    "ordered": "2026-04-16",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      }
+    ],
+    "total": 224
+  },
+  {
+    "_id": "O0183",
+    "customer": "C047",
+    "ordered": "2026-04-16",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 365
+  },
+  {
+    "_id": "O0184",
+    "customer": "C014",
+    "ordered": "2026-04-16",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      }
+    ],
+    "total": 200
+  },
+  {
+    "_id": "O0185",
+    "customer": "C021",
+    "ordered": "2026-04-16",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P08",
+        "qty": 5,
+        "price": 25
+      }
+    ],
+    "total": 365
+  },
+  {
+    "_id": "O0186",
+    "customer": "C002",
+    "ordered": "2026-04-16",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      }
+    ],
+    "total": 38
+  },
+  {
+    "_id": "O0187",
+    "customer": "C049",
+    "ordered": "2026-04-16",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      }
+    ],
+    "total": 435
+  },
+  {
+    "_id": "O0188",
+    "customer": "C013",
+    "ordered": "2026-04-16",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      }
+    ],
+    "total": 90
+  },
+  {
+    "_id": "O0189",
+    "customer": "C016",
+    "ordered": "2026-04-16",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      }
+    ],
+    "total": 420
+  },
+  {
+    "_id": "O0190",
+    "customer": "C002",
+    "ordered": "2026-04-16",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      }
+    ],
+    "total": 695
+  },
+  {
+    "_id": "O0191",
+    "customer": "C004",
+    "ordered": "2026-04-16",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      }
+    ],
+    "total": 450
+  },
+  {
+    "_id": "O0192",
+    "customer": "C002",
+    "ordered": "2026-04-16",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      },
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      },
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 40
+      }
+    ],
+    "total": 590
+  },
+  {
+    "_id": "O0193",
+    "customer": "C015",
+    "ordered": "2026-04-17",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      }
+    ],
+    "total": 370
+  },
+  {
+    "_id": "O0194",
+    "customer": "C008",
+    "ordered": "2026-04-17",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      }
+    ],
+    "total": 660
+  },
+  {
+    "_id": "O0195",
+    "customer": "C043",
+    "ordered": "2026-04-17",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      }
+    ],
+    "total": 45
+  },
+  {
+    "_id": "O0196",
+    "customer": "C004",
+    "ordered": "2026-04-17",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      }
+    ],
+    "total": 691
+  },
+  {
+    "_id": "O0197",
+    "customer": "C010",
+    "ordered": "2026-04-17",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      },
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 30
+      }
+    ],
+    "total": 365
+  },
+  {
+    "_id": "O0198",
+    "customer": "C047",
+    "ordered": "2026-04-17",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      }
+    ],
+    "total": 45
+  },
+  {
+    "_id": "O0199",
+    "customer": "C029",
+    "ordered": "2026-04-17",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      }
+    ],
+    "total": 515
+  },
+  {
+    "_id": "O0200",
+    "customer": "C009",
+    "ordered": "2026-04-17",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      }
+    ],
+    "total": 30
+  },
+  {
+    "_id": "O0201",
+    "customer": "C045",
+    "ordered": "2026-04-17",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      }
+    ],
+    "total": 72
+  },
+  {
+    "_id": "O0202",
+    "customer": "C048",
+    "ordered": "2026-04-17",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 863
+  },
+  {
+    "_id": "O0203",
+    "customer": "C014",
+    "ordered": "2026-04-17",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      }
+    ],
+    "total": 405
+  },
+  {
+    "_id": "O0204",
+    "customer": "C038",
+    "ordered": "2026-04-17",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 40
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      },
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      }
+    ],
+    "total": 635
+  },
+  {
+    "_id": "O0205",
+    "customer": "C039",
+    "ordered": "2026-04-18",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      }
+    ],
+    "total": 215
+  },
+  {
+    "_id": "O0206",
+    "customer": "C040",
+    "ordered": "2026-04-18",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      }
+    ],
+    "total": 430
+  },
+  {
+    "_id": "O0207",
+    "customer": "C028",
+    "ordered": "2026-04-18",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      }
+    ],
+    "total": 264
+  },
+  {
+    "_id": "O0208",
+    "customer": "C024",
+    "ordered": "2026-04-18",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 175
+  },
+  {
+    "_id": "O0209",
+    "customer": "C037",
+    "ordered": "2026-04-18",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      }
+    ],
+    "total": 160
+  },
+  {
+    "_id": "O0210",
+    "customer": "C026",
+    "ordered": "2026-04-18",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      },
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      }
+    ],
+    "total": 935
+  },
+  {
+    "_id": "O0211",
+    "customer": "C038",
+    "ordered": "2026-04-18",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      }
+    ],
+    "total": 47
+  },
+  {
+    "_id": "O0212",
+    "customer": "C020",
+    "ordered": "2026-04-18",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      }
+    ],
+    "total": 630
+  },
+  {
+    "_id": "O0213",
+    "customer": "C008",
+    "ordered": "2026-04-18",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      }
+    ],
+    "total": 65
+  },
+  {
+    "_id": "O0214",
+    "customer": "C001",
+    "ordered": "2026-04-18",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      }
+    ],
+    "total": 448
+  },
+  {
+    "_id": "O0215",
+    "customer": "C013",
+    "ordered": "2026-04-18",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      }
+    ],
+    "total": 325
+  },
+  {
+    "_id": "O0216",
+    "customer": "C053",
+    "ordered": "2026-04-18",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      }
+    ],
+    "total": 180
+  },
+  {
+    "_id": "O0217",
+    "customer": "C040",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      },
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      }
+    ],
+    "total": 355
+  },
+  {
+    "_id": "O0218",
+    "customer": "C031",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      }
+    ],
+    "total": 515
+  },
+  {
+    "_id": "O0219",
+    "customer": "C025",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      }
+    ],
+    "total": 74
+  },
+  {
+    "_id": "O0220",
+    "customer": "C020",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P08",
+        "qty": 5,
+        "price": 25
+      }
+    ],
+    "total": 925
+  },
+  {
+    "_id": "O0221",
+    "customer": "C035",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      }
+    ],
+    "total": 24
+  },
+  {
+    "_id": "O0222",
+    "customer": "C024",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      }
+    ],
+    "total": 32
+  },
+  {
+    "_id": "O0223",
+    "customer": "C017",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 55
+  },
+  {
+    "_id": "O0224",
+    "customer": "C042",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      }
+    ],
+    "total": 158
+  },
+  {
+    "_id": "O0225",
+    "customer": "C050",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      }
+    ],
+    "total": 150
+  },
+  {
+    "_id": "O0226",
+    "customer": "C012",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      }
+    ],
+    "total": 45
+  },
+  {
+    "_id": "O0227",
+    "customer": "C010",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      }
+    ],
+    "total": 100
+  },
+  {
+    "_id": "O0228",
+    "customer": "C060",
+    "ordered": "2026-04-19",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      },
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      }
+    ],
+    "total": 290
+  },
+  {
+    "_id": "O0229",
+    "customer": "C040",
+    "ordered": "2026-04-20",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      }
+    ],
+    "total": 561
+  },
+  {
+    "_id": "O0230",
+    "customer": "C022",
+    "ordered": "2026-04-20",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      },
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      }
+    ],
+    "total": 667
+  },
+  {
+    "_id": "O0231",
+    "customer": "C043",
+    "ordered": "2026-04-20",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 185
+  },
+  {
+    "_id": "O0232",
+    "customer": "C010",
+    "ordered": "2026-04-20",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      }
+    ],
+    "total": 95
+  },
+  {
+    "_id": "O0233",
+    "customer": "C018",
+    "ordered": "2026-04-20",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      }
+    ],
+    "total": 24
+  },
+  {
+    "_id": "O0234",
+    "customer": "C015",
+    "ordered": "2026-04-20",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      }
+    ],
+    "total": 736
+  },
+  {
+    "_id": "O0235",
+    "customer": "C025",
+    "ordered": "2026-04-20",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      }
+    ],
+    "total": 331
+  },
+  {
+    "_id": "O0236",
+    "customer": "C049",
+    "ordered": "2026-04-20",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      }
+    ],
+    "total": 65
+  },
+  {
+    "_id": "O0237",
+    "customer": "C055",
+    "ordered": "2026-04-20",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      }
+    ],
+    "total": 405
+  },
+  {
+    "_id": "O0238",
+    "customer": "C003",
+    "ordered": "2026-04-20",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      }
+    ],
+    "total": 135
+  },
+  {
+    "_id": "O0239",
+    "customer": "C042",
+    "ordered": "2026-04-20",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      }
+    ],
+    "total": 459
+  },
+  {
+    "_id": "O0240",
+    "customer": "C031",
+    "ordered": "2026-04-20",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      }
+    ],
+    "total": 305
+  },
+  {
+    "_id": "O0241",
+    "customer": "C033",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      }
+    ],
+    "total": 325
+  },
+  {
+    "_id": "O0242",
+    "customer": "C023",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      }
+    ],
+    "total": 235
+  },
+  {
+    "_id": "O0243",
+    "customer": "C001",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 30
+      }
+    ],
+    "total": 120
+  },
+  {
+    "_id": "O0244",
+    "customer": "C041",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      }
+    ],
+    "total": 118
+  },
+  {
+    "_id": "O0245",
+    "customer": "C014",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      }
+    ],
+    "total": 300
+  },
+  {
+    "_id": "O0246",
+    "customer": "C028",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      }
+    ],
+    "total": 680
+  },
+  {
+    "_id": "O0247",
+    "customer": "C011",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      },
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      }
+    ],
+    "total": 879
+  },
+  {
+    "_id": "O0248",
+    "customer": "C007",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      }
+    ],
+    "total": 335
+  },
+  {
+    "_id": "O0249",
+    "customer": "C043",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      }
+    ],
+    "total": 360
+  },
+  {
+    "_id": "O0250",
+    "customer": "C042",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      }
+    ],
+    "total": 265
+  },
+  {
+    "_id": "O0251",
+    "customer": "C056",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 265
+  },
+  {
+    "_id": "O0252",
+    "customer": "C022",
+    "ordered": "2026-04-21",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      }
+    ],
+    "total": 295
+  },
+  {
+    "_id": "O0253",
+    "customer": "C007",
+    "ordered": "2026-04-22",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      }
+    ],
+    "total": 230
+  },
+  {
+    "_id": "O0254",
+    "customer": "C013",
+    "ordered": "2026-04-22",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      }
+    ],
+    "total": 235
+  },
+  {
+    "_id": "O0255",
+    "customer": "C008",
+    "ordered": "2026-04-22",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      }
+    ],
+    "total": 140
+  },
+  {
+    "_id": "O0256",
+    "customer": "C009",
+    "ordered": "2026-04-22",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      }
+    ],
+    "total": 210
+  },
+  {
+    "_id": "O0257",
+    "customer": "C056",
+    "ordered": "2026-04-22",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      }
+    ],
+    "total": 635
+  },
+  {
+    "_id": "O0258",
+    "customer": "C045",
+    "ordered": "2026-04-22",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      }
+    ],
+    "total": 130
+  },
+  {
+    "_id": "O0259",
+    "customer": "C047",
+    "ordered": "2026-04-22",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      }
+    ],
+    "total": 45
+  },
+  {
+    "_id": "O0260",
+    "customer": "C043",
+    "ordered": "2026-04-22",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 250
+  },
+  {
+    "_id": "O0261",
+    "customer": "C058",
+    "ordered": "2026-04-22",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      }
+    ],
+    "total": 30
+  },
+  {
+    "_id": "O0262",
+    "customer": "C040",
+    "ordered": "2026-04-22",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      }
+    ],
+    "total": 285
+  },
+  {
+    "_id": "O0263",
+    "customer": "C042",
+    "ordered": "2026-04-22",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      }
+    ],
+    "total": 203
+  },
+  {
+    "_id": "O0264",
+    "customer": "C019",
+    "ordered": "2026-04-22",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      }
+    ],
+    "total": 128
+  },
+  {
+    "_id": "O0265",
+    "customer": "C016",
+    "ordered": "2026-04-23",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      }
+    ],
+    "total": 160
+  },
+  {
+    "_id": "O0266",
+    "customer": "C050",
+    "ordered": "2026-04-23",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      }
+    ],
+    "total": 321
+  },
+  {
+    "_id": "O0267",
+    "customer": "C005",
+    "ordered": "2026-04-23",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      },
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      }
+    ],
+    "total": 990
+  },
+  {
+    "_id": "O0268",
+    "customer": "C023",
+    "ordered": "2026-04-23",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      },
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 285
+  },
+  {
+    "_id": "O0269",
+    "customer": "C046",
+    "ordered": "2026-04-23",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      }
+    ],
+    "total": 465
+  },
+  {
+    "_id": "O0270",
+    "customer": "C019",
+    "ordered": "2026-04-23",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      },
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 40
+      }
+    ],
+    "total": 250
+  },
+  {
+    "_id": "O0271",
+    "customer": "C024",
+    "ordered": "2026-04-23",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      }
+    ],
+    "total": 330
+  },
+  {
+    "_id": "O0272",
+    "customer": "C012",
+    "ordered": "2026-04-23",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 40
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      }
+    ],
+    "total": 680
+  },
+  {
+    "_id": "O0273",
+    "customer": "C002",
+    "ordered": "2026-04-23",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      }
+    ],
+    "total": 102
+  },
+  {
+    "_id": "O0274",
+    "customer": "C010",
+    "ordered": "2026-04-23",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      }
+    ],
+    "total": 68
+  },
+  {
+    "_id": "O0275",
+    "customer": "C052",
+    "ordered": "2026-04-23",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      }
+    ],
+    "total": 140
+  },
+  {
+    "_id": "O0276",
+    "customer": "C035",
+    "ordered": "2026-04-23",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      }
+    ],
+    "total": 350
+  },
+  {
+    "_id": "O0277",
+    "customer": "C056",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      }
+    ],
+    "total": 527
+  },
+  {
+    "_id": "O0278",
+    "customer": "C011",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      }
+    ],
+    "total": 291
+  },
+  {
+    "_id": "O0279",
+    "customer": "C037",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      }
+    ],
+    "total": 530
+  },
+  {
+    "_id": "O0280",
+    "customer": "C043",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      }
+    ],
+    "total": 660
+  },
+  {
+    "_id": "O0281",
+    "customer": "C039",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      }
+    ],
+    "total": 58
+  },
+  {
+    "_id": "O0282",
+    "customer": "C004",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 40
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      }
+    ],
+    "total": 325
+  },
+  {
+    "_id": "O0283",
+    "customer": "C060",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      }
+    ],
+    "total": 230
+  },
+  {
+    "_id": "O0284",
+    "customer": "C027",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      }
+    ],
+    "total": 284
+  },
+  {
+    "_id": "O0285",
+    "customer": "C006",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 275
+  },
+  {
+    "_id": "O0286",
+    "customer": "C022",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      }
+    ],
+    "total": 160
+  },
+  {
+    "_id": "O0287",
+    "customer": "C054",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      }
+    ],
+    "total": 150
+  },
+  {
+    "_id": "O0288",
+    "customer": "C030",
+    "ordered": "2026-04-24",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      }
+    ],
+    "total": 40
+  },
+  {
+    "_id": "O0289",
+    "customer": "C021",
+    "ordered": "2026-04-25",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      },
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      }
+    ],
+    "total": 395
+  },
+  {
+    "_id": "O0290",
+    "customer": "C042",
+    "ordered": "2026-04-25",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      }
+    ],
+    "total": 70
+  },
+  {
+    "_id": "O0291",
+    "customer": "C002",
+    "ordered": "2026-04-25",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 475
+  },
+  {
+    "_id": "O0292",
+    "customer": "C049",
+    "ordered": "2026-04-25",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      }
+    ],
+    "total": 177
+  },
+  {
+    "_id": "O0293",
+    "customer": "C011",
+    "ordered": "2026-04-25",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      }
+    ],
+    "total": 65
+  },
+  {
+    "_id": "O0294",
+    "customer": "C021",
+    "ordered": "2026-04-25",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      }
+    ],
+    "total": 895
+  },
+  {
+    "_id": "O0295",
+    "customer": "C009",
+    "ordered": "2026-04-25",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      }
+    ],
+    "total": 285
+  },
+  {
+    "_id": "O0296",
+    "customer": "C039",
+    "ordered": "2026-04-25",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      }
+    ],
+    "total": 596
+  },
+  {
+    "_id": "O0297",
+    "customer": "C058",
+    "ordered": "2026-04-25",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      }
+    ],
+    "total": 188
+  },
+  {
+    "_id": "O0298",
+    "customer": "C018",
+    "ordered": "2026-04-25",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      }
+    ],
+    "total": 179
+  },
+  {
+    "_id": "O0299",
+    "customer": "C043",
+    "ordered": "2026-04-25",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      }
+    ],
+    "total": 705
+  },
+  {
+    "_id": "O0300",
+    "customer": "C037",
+    "ordered": "2026-04-25",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      }
+    ],
+    "total": 105
+  },
+  {
+    "_id": "O0301",
+    "customer": "C015",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      }
+    ],
+    "total": 90
+  },
+  {
+    "_id": "O0302",
+    "customer": "C015",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      }
+    ],
+    "total": 715
+  },
+  {
+    "_id": "O0303",
+    "customer": "C005",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      }
+    ],
+    "total": 375
+  },
+  {
+    "_id": "O0304",
+    "customer": "C039",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      }
+    ],
+    "total": 580
+  },
+  {
+    "_id": "O0305",
+    "customer": "C046",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      }
+    ],
+    "total": 245
+  },
+  {
+    "_id": "O0306",
+    "customer": "C003",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      },
+      {
+        "sku": "P03",
+        "qty": 4,
+        "price": 40
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      }
+    ],
+    "total": 252
+  },
+  {
+    "_id": "O0307",
+    "customer": "C045",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      }
+    ],
+    "total": 15
+  },
+  {
+    "_id": "O0308",
+    "customer": "C024",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      }
+    ],
+    "total": 200
+  },
+  {
+    "_id": "O0309",
+    "customer": "C059",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      }
+    ],
+    "total": 170
+  },
+  {
+    "_id": "O0310",
+    "customer": "C046",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      },
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      }
+    ],
+    "total": 470
+  },
+  {
+    "_id": "O0311",
+    "customer": "C019",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      }
+    ],
+    "total": 780
+  },
+  {
+    "_id": "O0312",
+    "customer": "C055",
+    "ordered": "2026-04-26",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P01",
+        "qty": 5,
+        "price": 65
+      }
+    ],
+    "total": 349
+  },
+  {
+    "_id": "O0313",
+    "customer": "C048",
+    "ordered": "2026-04-27",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 30
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      }
+    ],
+    "total": 275
+  },
+  {
+    "_id": "O0314",
+    "customer": "C042",
+    "ordered": "2026-04-27",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      }
+    ],
+    "total": 850
+  },
+  {
+    "_id": "O0315",
+    "customer": "C050",
+    "ordered": "2026-04-27",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 30
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      }
+    ],
+    "total": 545
+  },
+  {
+    "_id": "O0316",
+    "customer": "C015",
+    "ordered": "2026-04-27",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      }
+    ],
+    "total": 380
+  },
+  {
+    "_id": "O0317",
+    "customer": "C025",
+    "ordered": "2026-04-27",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      }
+    ],
+    "total": 309
+  },
+  {
+    "_id": "O0318",
+    "customer": "C006",
+    "ordered": "2026-04-27",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 30
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      }
+    ],
+    "total": 225
+  },
+  {
+    "_id": "O0319",
+    "customer": "C002",
+    "ordered": "2026-04-27",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 5,
+        "price": 25
+      }
+    ],
+    "total": 125
+  },
+  {
+    "_id": "O0320",
+    "customer": "C018",
+    "ordered": "2026-04-27",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      }
+    ],
+    "total": 218
+  },
+  {
+    "_id": "O0321",
+    "customer": "C026",
+    "ordered": "2026-04-27",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      }
+    ],
+    "total": 480
+  },
+  {
+    "_id": "O0322",
+    "customer": "C030",
+    "ordered": "2026-04-27",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      }
+    ],
+    "total": 140
+  },
+  {
+    "_id": "O0323",
+    "customer": "C039",
+    "ordered": "2026-04-27",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      }
+    ],
+    "total": 275
+  },
+  {
+    "_id": "O0324",
+    "customer": "C031",
+    "ordered": "2026-04-27",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      },
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      }
+    ],
+    "total": 515
+  },
+  {
+    "_id": "O0325",
+    "customer": "C051",
+    "ordered": "2026-04-28",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      },
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      }
+    ],
+    "total": 164
+  },
+  {
+    "_id": "O0326",
+    "customer": "C020",
+    "ordered": "2026-04-28",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      }
+    ],
+    "total": 350
+  },
+  {
+    "_id": "O0327",
+    "customer": "C054",
+    "ordered": "2026-04-28",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      },
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      }
+    ],
+    "total": 470
+  },
+  {
+    "_id": "O0328",
+    "customer": "C020",
+    "ordered": "2026-04-28",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      }
+    ],
+    "total": 600
+  },
+  {
+    "_id": "O0329",
+    "customer": "C029",
+    "ordered": "2026-04-28",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 2,
+        "price": 40
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      }
+    ],
+    "total": 140
+  },
+  {
+    "_id": "O0330",
+    "customer": "C041",
+    "ordered": "2026-04-28",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      },
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      },
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      }
+    ],
+    "total": 800
+  },
+  {
+    "_id": "O0331",
+    "customer": "C025",
+    "ordered": "2026-04-28",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      },
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P05",
+        "qty": 5,
+        "price": 8
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      }
+    ],
+    "total": 505
+  },
+  {
+    "_id": "O0332",
+    "customer": "C016",
+    "ordered": "2026-04-28",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      }
+    ],
+    "total": 40
+  },
+  {
+    "_id": "O0333",
+    "customer": "C020",
+    "ordered": "2026-04-28",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      },
+      {
+        "sku": "P02",
+        "qty": 2,
+        "price": 15
+      }
+    ],
+    "total": 356
+  },
+  {
+    "_id": "O0334",
+    "customer": "C012",
+    "ordered": "2026-04-28",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 175
+  },
+  {
+    "_id": "O0335",
+    "customer": "C021",
+    "ordered": "2026-04-28",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 3,
+        "price": 30
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      }
+    ],
+    "total": 130
+  },
+  {
+    "_id": "O0336",
+    "customer": "C060",
+    "ordered": "2026-04-28",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      },
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      }
+    ],
+    "total": 176
+  },
+  {
+    "_id": "O0337",
+    "customer": "C057",
+    "ordered": "2026-04-29",
+    "status": "Ready",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      }
+    ],
+    "total": 480
+  },
+  {
+    "_id": "O0338",
+    "customer": "C007",
+    "ordered": "2026-04-29",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      }
+    ],
+    "total": 285
+  },
+  {
+    "_id": "O0339",
+    "customer": "C027",
+    "ordered": "2026-04-29",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      }
+    ],
+    "total": 50
+  },
+  {
+    "_id": "O0340",
+    "customer": "C028",
+    "ordered": "2026-04-29",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P07",
+        "qty": 1,
+        "price": 120
+      },
+      {
+        "sku": "P05",
+        "qty": 1,
+        "price": 8
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      }
+    ],
+    "total": 333
+  },
+  {
+    "_id": "O0341",
+    "customer": "C022",
+    "ordered": "2026-04-29",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      }
+    ],
+    "total": 105
+  },
+  {
+    "_id": "O0342",
+    "customer": "C045",
+    "ordered": "2026-04-29",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      }
+    ],
+    "total": 314
+  },
+  {
+    "_id": "O0343",
+    "customer": "C006",
+    "ordered": "2026-04-29",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      },
+      {
+        "sku": "P07",
+        "qty": 4,
+        "price": 120
+      }
+    ],
+    "total": 505
+  },
+  {
+    "_id": "O0344",
+    "customer": "C003",
+    "ordered": "2026-04-29",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P08",
+        "qty": 2,
+        "price": 25
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      },
+      {
+        "sku": "P07",
+        "qty": 3,
+        "price": 120
+      },
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      }
+    ],
+    "total": 540
+  },
+  {
+    "_id": "O0345",
+    "customer": "C033",
+    "ordered": "2026-04-29",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      }
+    ],
+    "total": 30
+  },
+  {
+    "_id": "O0346",
+    "customer": "C018",
+    "ordered": "2026-04-29",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 5,
+        "price": 35
+      }
+    ],
+    "total": 175
+  },
+  {
+    "_id": "O0347",
+    "customer": "C033",
+    "ordered": "2026-04-29",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      },
+      {
+        "sku": "P03",
+        "qty": 1,
+        "price": 40
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      }
+    ],
+    "total": 204
+  },
+  {
+    "_id": "O0348",
+    "customer": "C016",
+    "ordered": "2026-04-29",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 40
+      },
+      {
+        "sku": "P02",
+        "qty": 1,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 1,
+        "price": 25
+      }
+    ],
+    "total": 240
+  },
+  {
+    "_id": "O0349",
+    "customer": "C043",
+    "ordered": "2026-04-30",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 4,
+        "price": 35
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      }
+    ],
+    "total": 172
+  },
+  {
+    "_id": "O0350",
+    "customer": "C060",
+    "ordered": "2026-04-30",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      },
+      {
+        "sku": "P04",
+        "qty": 4,
+        "price": 30
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      },
+      {
+        "sku": "P06",
+        "qty": 1,
+        "price": 35
+      }
+    ],
+    "total": 950
+  },
+  {
+    "_id": "O0351",
+    "customer": "C060",
+    "ordered": "2026-04-30",
+    "status": "Ready",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 5,
+        "price": 30
+      },
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      }
+    ],
+    "total": 340
+  },
+  {
+    "_id": "O0352",
+    "customer": "C003",
+    "ordered": "2026-04-30",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P06",
+        "qty": 3,
+        "price": 35
+      },
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P02",
+        "qty": 3,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 1,
+        "price": 65
+      }
+    ],
+    "total": 239
+  },
+  {
+    "_id": "O0353",
+    "customer": "C050",
+    "ordered": "2026-04-30",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 5,
+        "price": 15
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 4,
+        "price": 8
+      }
+    ],
+    "total": 377
+  },
+  {
+    "_id": "O0354",
+    "customer": "C040",
+    "ordered": "2026-04-30",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      },
+      {
+        "sku": "P03",
+        "qty": 3,
+        "price": 40
+      }
+    ],
+    "total": 174
+  },
+  {
+    "_id": "O0355",
+    "customer": "C021",
+    "ordered": "2026-04-30",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P07",
+        "qty": 2,
+        "price": 120
+      },
+      {
+        "sku": "P06",
+        "qty": 2,
+        "price": 35
+      },
+      {
+        "sku": "P08",
+        "qty": 3,
+        "price": 25
+      },
+      {
+        "sku": "P01",
+        "qty": 2,
+        "price": 65
+      }
+    ],
+    "total": 515
+  },
+  {
+    "_id": "O0356",
+    "customer": "C010",
+    "ordered": "2026-04-30",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P05",
+        "qty": 3,
+        "price": 8
+      },
+      {
+        "sku": "P08",
+        "qty": 4,
+        "price": 25
+      },
+      {
+        "sku": "P07",
+        "qty": 5,
+        "price": 120
+      }
+    ],
+    "total": 724
+  },
+  {
+    "_id": "O0357",
+    "customer": "C005",
+    "ordered": "2026-04-30",
+    "status": "Ready",
+    "items": [
+      {
+        "sku": "P02",
+        "qty": 4,
+        "price": 15
+      },
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P04",
+        "qty": 2,
+        "price": 30
+      }
+    ],
+    "total": 380
+  },
+  {
+    "_id": "O0358",
+    "customer": "C056",
+    "ordered": "2026-04-30",
+    "status": "Cancelled",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 3,
+        "price": 65
+      }
+    ],
+    "total": 195
+  },
+  {
+    "_id": "O0359",
+    "customer": "C032",
+    "ordered": "2026-04-30",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P04",
+        "qty": 1,
+        "price": 30
+      }
+    ],
+    "total": 30
+  },
+  {
+    "_id": "O0360",
+    "customer": "C051",
+    "ordered": "2026-04-30",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P01",
+        "qty": 4,
+        "price": 65
+      },
+      {
+        "sku": "P05",
+        "qty": 2,
+        "price": 8
+      }
+    ],
+    "total": 276
+  },
+  {
+    "_id": "O0001",
+    "customer": "C019",
+    "ordered": "2026-04-01",
+    "status": "Collected",
+    "items": [
+      {
+        "sku": "P03",
+        "qty": 5,
+        "price": 38
+      }
+    ],
+    "total": 190
+  }
+]

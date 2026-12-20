@@ -1,0 +1,145 @@
+{
+  "duplicate ID (extra rows)": {
+    "before": 1,
+    "after": 0,
+    "rawIDs": [
+      "O0001 row 361"
+    ],
+    "cleanIDs": []
+  },
+  "invalid ID format": {
+    "before": 0,
+    "after": 0,
+    "rawIDs": [],
+    "cleanIDs": []
+  },
+  "missing or null": {
+    "before": 2,
+    "after": 0,
+    "rawIDs": [
+      "O0007",
+      "O0012"
+    ],
+    "cleanIDs": []
+  },
+  "wrong scalar type": {
+    "before": 1,
+    "after": 0,
+    "rawIDs": [
+      "O0002"
+    ],
+    "cleanIDs": []
+  },
+  "invalid segment": {
+    "before": 0,
+    "after": 0,
+    "rawIDs": [],
+    "cleanIDs": []
+  },
+  "invalid name or list price": {
+    "before": 0,
+    "after": 0,
+    "rawIDs": [],
+    "cleanIDs": []
+  },
+  "invalid status": {
+    "before": 2,
+    "after": 0,
+    "rawIDs": [
+      "O0003",
+      "O0004"
+    ],
+    "cleanIDs": []
+  },
+  "non-ISO or invalid day": {
+    "before": 2,
+    "after": 0,
+    "rawIDs": [
+      "O0005",
+      "O0006"
+    ],
+    "cleanIDs": []
+  },
+  "outside April": {
+    "before": 0,
+    "after": 0,
+    "rawIDs": [],
+    "cleanIDs": []
+  },
+  "unknown customer": {
+    "before": 1,
+    "after": 0,
+    "rawIDs": [
+      "O0008"
+    ],
+    "cleanIDs": []
+  },
+  "unknown SKU": {
+    "before": 1,
+    "after": 0,
+    "rawIDs": [
+      "O0009"
+    ],
+    "cleanIDs": []
+  },
+  "invalid basket size": {
+    "before": 0,
+    "after": 0,
+    "rawIDs": [],
+    "cleanIDs": []
+  },
+  "repeated SKU": {
+    "before": 0,
+    "after": 0,
+    "rawIDs": [],
+    "cleanIDs": []
+  },
+  "quantity outside 1-50": {
+    "before": 1,
+    "after": 0,
+    "rawIDs": [
+      "O0010"
+    ],
+    "cleanIDs": []
+  },
+  "price outside 1-500": {
+    "before": 0,
+    "after": 0,
+    "rawIDs": [],
+    "cleanIDs": []
+  },
+  "total outside 1-100000": {
+    "before": 0,
+    "after": 0,
+    "rawIDs": [],
+    "cleanIDs": []
+  },
+  "total mismatch": {
+    "before": 2,
+    "after": 0,
+    "rawIDs": [
+      "O0010",
+      "O0011"
+    ],
+    "cleanIDs": []
+  },
+  "total untestable": {
+    "before": 2,
+    "after": 0,
+    "rawIDs": [
+      "O0002",
+      "O0012"
+    ],
+    "cleanIDs": []
+  },
+  "large line above 10 (review)": {
+    "before": 1,
+    "after": 1,
+    "rawIDs": [
+      "O0120"
+    ],
+    "cleanIDs": [
+      "O0120"
+    ]
+  }
+}

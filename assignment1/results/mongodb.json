@@ -1,0 +1,131 @@
+{
+  "validation": {
+    "customerOrphans": [],
+    "skuOrphans": [],
+    "wrongDateType": [],
+    "wrongTotals": []
+  },
+  "Q1": {
+    "customers": 60,
+    "products": 8,
+    "orders": 355,
+    "Collected": 319,
+    "Ready": 3,
+    "Cancelled": 33
+  },
+  "Q2": [
+    {
+      "_id": "O0337",
+      "customer": "C057",
+      "ordered": "2026-04-29",
+      "total": 480
+    },
+    {
+      "_id": "O0351",
+      "customer": "C060",
+      "ordered": "2026-04-30",
+      "total": 340
+    },
+    {
+      "_id": "O0357",
+      "customer": "C005",
+      "ordered": "2026-04-30",
+      "total": 380
+    }
+  ],
+  "Q3": [
+    {
+      "_id": "O0055",
+      "total": 837
+    },
+    {
+      "_id": "O0079",
+      "total": 816
+    },
+    {
+      "_id": "O0005",
+      "total": 695
+    },
+    {
+      "_id": "O0021",
+      "total": 644
+    },
+    {
+      "_id": "O0078",
+      "total": 626
+    }
+  ],
+  "Q4": 60,
+  "Q5": [
+    {
+      "_id": "Student",
+      "orders": 234,
+      "INR": 70131
+    },
+    {
+      "_id": "Staff",
+      "orders": 59,
+      "INR": 18401
+    },
+    {
+      "_id": "Club",
+      "orders": 26,
+      "INR": 9512
+    }
+  ],
+  "Q6": [
+    {
+      "_id": "P01",
+      "name": "Notebook",
+      "units": 339,
+      "INR": 21899
+    },
+    {
+      "_id": "P05",
+      "name": "Pencil",
+      "units": 318,
+      "INR": 2430
+    },
+    {
+      "_id": "P06",
+      "name": "Marker",
+      "units": 312,
+      "INR": 10800
+    },
+    {
+      "_id": "P02",
+      "name": "Gel pen",
+      "units": 303,
+      "INR": 4411
+    },
+    {
+      "_id": "P03",
+      "name": "Graph pad",
+      "units": 288,
+      "INR": 11396
+    },
+    {
+      "_id": "P07",
+      "name": "Sketchbook",
+      "units": 276,
+      "INR": 33016
+    },
+    {
+      "_id": "P08",
+      "name": "Glue stick",
+      "units": 274,
+      "INR": 6758
+    },
+    {
+      "_id": "P04",
+      "name": "Folder",
+      "units": 249,
+      "INR": 7334
+    }
+  ],
+  "reconciled": {
+    "collectedINR": 98044,
+    "units": 2359,
+    "allStatusINR": 111491
+  }
+}

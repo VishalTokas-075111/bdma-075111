@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "P01",
+    "name": "Notebook",
+    "listPrice": 65
+  },
+  {
+    "_id": "P02",
+    "name": "Gel pen",
+    "listPrice": 15
+  },
+  {
+    "_id": "P03",
+    "name": "Graph pad",
+    "listPrice": 40
+  },
+  {
+    "_id": "P04",
+    "name": "Folder",
+    "listPrice": 30
+  },
+  {
+    "_id": "P05",
+    "name": "Pencil",
+    "listPrice": 8
+  },
+  {
+    "_id": "P06",
+    "name": "Marker",
+    "listPrice": 35
+  },
+  {
+    "_id": "P07",
+    "name": "Sketchbook",
+    "listPrice": 120
+  },
+  {
+    "_id": "P08",
+    "name": "Glue stick",
+    "listPrice": 25
+  }
+]
