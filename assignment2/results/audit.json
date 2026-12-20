@@ -1,0 +1,626 @@
+{
+  "before": {
+    "rows": 3979,
+    "duplicateExtra": 3,
+    "missingOrNull": 0,
+    "extraFields": 0,
+    "invalidID": 0,
+    "invalidDay": 0,
+    "invalidShift": 36,
+    "orphanQueue": 0,
+    "wrongType": 27,
+    "rangeError": 0,
+    "longWork": 17,
+    "masterMismatch": 0
+  },
+  "after": {
+    "rows": 3976,
+    "duplicateExtra": 0,
+    "missingOrNull": 0,
+    "extraFields": 0,
+    "invalidID": 0,
+    "invalidDay": 0,
+    "invalidShift": 0,
+    "orphanQueue": 0,
+    "wrongType": 0,
+    "rangeError": 0,
+    "longWork": 17,
+    "masterMismatch": 0
+  },
+  "edits": [
+    [
+      1,
+      "T00001",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      2,
+      "T00002",
+      "workMin",
+      "5",
+      5
+    ],
+    [
+      114,
+      "T00114",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      153,
+      "T00153",
+      "workMin",
+      "35",
+      35
+    ],
+    [
+      227,
+      "T00227",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      304,
+      "T00304",
+      "workMin",
+      "12",
+      12
+    ],
+    [
+      340,
+      "T00340",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      453,
+      "T00453",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      455,
+      "T00455",
+      "workMin",
+      "9",
+      9
+    ],
+    [
+      566,
+      "T00566",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      606,
+      "T00606",
+      "workMin",
+      "5",
+      5
+    ],
+    [
+      679,
+      "T00679",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      757,
+      "T00757",
+      "workMin",
+      "9",
+      9
+    ],
+    [
+      792,
+      "T00792",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      905,
+      "T00905",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      908,
+      "T00908",
+      "workMin",
+      "26",
+      26
+    ],
+    [
+      1018,
+      "T01018",
+      "shift",
+      " late ",
+      "Late"
+    ],
+    [
+      1059,
+      "T01059",
+      "workMin",
+      "28",
+      28
+    ],
+    [
+      1131,
+      "T01131",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      1210,
+      "T01210",
+      "workMin",
+      "16",
+      16
+    ],
+    [
+      1244,
+      "T01244",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      1357,
+      "T01357",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      1361,
+      "T01361",
+      "workMin",
+      "18",
+      18
+    ],
+    [
+      1470,
+      "T01470",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      1512,
+      "T01512",
+      "workMin",
+      "32",
+      32
+    ],
+    [
+      1583,
+      "T01583",
+      "shift",
+      " late ",
+      "Late"
+    ],
+    [
+      1663,
+      "T01663",
+      "workMin",
+      "24",
+      24
+    ],
+    [
+      1696,
+      "T01696",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      1809,
+      "T01809",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      1814,
+      "T01814",
+      "workMin",
+      "21",
+      21
+    ],
+    [
+      1922,
+      "T01922",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      1965,
+      "T01965",
+      "workMin",
+      "29",
+      29
+    ],
+    [
+      2035,
+      "T02035",
+      "shift",
+      " late ",
+      "Late"
+    ],
+    [
+      2116,
+      "T02116",
+      "workMin",
+      "31",
+      31
+    ],
+    [
+      2148,
+      "T02148",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      2261,
+      "T02261",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      2267,
+      "T02267",
+      "workMin",
+      "11",
+      11
+    ],
+    [
+      2374,
+      "T02374",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      2418,
+      "T02418",
+      "workMin",
+      "32",
+      32
+    ],
+    [
+      2487,
+      "T02487",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      2569,
+      "T02569",
+      "workMin",
+      "33",
+      33
+    ],
+    [
+      2600,
+      "T02600",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      2713,
+      "T02713",
+      "shift",
+      " late ",
+      "Late"
+    ],
+    [
+      2720,
+      "T02720",
+      "workMin",
+      "18",
+      18
+    ],
+    [
+      2826,
+      "T02826",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      2871,
+      "T02871",
+      "workMin",
+      "42",
+      42
+    ],
+    [
+      2939,
+      "T02939",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      3022,
+      "T03022",
+      "workMin",
+      "40",
+      40
+    ],
+    [
+      3052,
+      "T03052",
+      "shift",
+      " late ",
+      "Late"
+    ],
+    [
+      3165,
+      "T03165",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      3173,
+      "T03173",
+      "workMin",
+      "7",
+      7
+    ],
+    [
+      3278,
+      "T03278",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      3324,
+      "T03324",
+      "workMin",
+      "17",
+      17
+    ],
+    [
+      3391,
+      "T03391",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      3475,
+      "T03475",
+      "workMin",
+      "6",
+      6
+    ],
+    [
+      3504,
+      "T03504",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      3617,
+      "T03617",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      3626,
+      "T03626",
+      "workMin",
+      "8",
+      8
+    ],
+    [
+      3730,
+      "T03730",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      3777,
+      "T03777",
+      "workMin",
+      "13",
+      13
+    ],
+    [
+      3843,
+      "T03843",
+      "shift",
+      " early ",
+      "Early"
+    ],
+    [
+      3928,
+      "T03928",
+      "workMin",
+      "6",
+      6
+    ],
+    [
+      3956,
+      "T03956",
+      "shift",
+      " middle ",
+      "Middle"
+    ],
+    [
+      3977,
+      "T00008",
+      "remove identical copy"
+    ],
+    [
+      3978,
+      "T00128",
+      "remove identical copy"
+    ],
+    [
+      3979,
+      "T00401",
+      "remove identical copy"
+    ]
+  ],
+  "reviewed": [
+    {
+      "_id": "T00014",
+      "day": "2026-04-01",
+      "shift": "Early",
+      "queue": "A",
+      "responseMin": 23,
+      "workMin": 109
+    },
+    {
+      "_id": "T00264",
+      "day": "2026-04-07",
+      "shift": "Early",
+      "queue": "A",
+      "responseMin": 20,
+      "workMin": 106
+    },
+    {
+      "_id": "T00447",
+      "day": "2026-04-10",
+      "shift": "Middle",
+      "queue": "A",
+      "responseMin": 30,
+      "workMin": 97
+    },
+    {
+      "_id": "T00660",
+      "day": "2026-04-15",
+      "shift": "Middle",
+      "queue": "N",
+      "responseMin": 16,
+      "workMin": 111
+    },
+    {
+      "_id": "T01360",
+      "day": "2026-05-01",
+      "shift": "Middle",
+      "queue": "A",
+      "responseMin": 12,
+      "workMin": 109
+    },
+    {
+      "_id": "T01701",
+      "day": "2026-05-10",
+      "shift": "Early",
+      "queue": "A",
+      "responseMin": 12,
+      "workMin": 109
+    },
+    {
+      "_id": "T02375",
+      "day": "2026-05-25",
+      "shift": "Early",
+      "queue": "D",
+      "responseMin": 7,
+      "workMin": 125
+    },
+    {
+      "_id": "T02442",
+      "day": "2026-05-26",
+      "shift": "Middle",
+      "queue": "N",
+      "responseMin": 28,
+      "workMin": 125
+    },
+    {
+      "_id": "T02455",
+      "day": "2026-05-26",
+      "shift": "Late",
+      "queue": "D",
+      "responseMin": 33,
+      "workMin": 102
+    },
+    {
+      "_id": "T02714",
+      "day": "2026-06-01",
+      "shift": "Late",
+      "queue": "D",
+      "responseMin": 35,
+      "workMin": 128
+    },
+    {
+      "_id": "T02906",
+      "day": "2026-06-05",
+      "shift": "Late",
+      "queue": "A",
+      "responseMin": 30,
+      "workMin": 103
+    },
+    {
+      "_id": "T03165",
+      "day": "2026-06-12",
+      "shift": "Early",
+      "queue": "A",
+      "responseMin": 14,
+      "workMin": 102
+    },
+    {
+      "_id": "T03189",
+      "day": "2026-06-12",
+      "shift": "Middle",
+      "queue": "A",
+      "responseMin": 32,
+      "workMin": 104
+    },
+    {
+      "_id": "T03354",
+      "day": "2026-06-16",
+      "shift": "Late",
+      "queue": "A",
+      "responseMin": 20,
+      "workMin": 96
+    },
+    {
+      "_id": "T03676",
+      "day": "2026-06-24",
+      "shift": "Middle",
+      "queue": "N",
+      "responseMin": 23,
+      "workMin": 107
+    },
+    {
+      "_id": "T03726",
+      "day": "2026-06-25",
+      "shift": "Early",
+      "queue": "A",
+      "responseMin": 3,
+      "workMin": 109
+    },
+    {
+      "_id": "T03759",
+      "day": "2026-06-25",
+      "shift": "Late",
+      "queue": "N",
+      "responseMin": 41,
+      "workMin": 125
+    }
+  ]
+}

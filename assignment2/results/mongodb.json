@@ -1,0 +1,62 @@
+{
+  "P1": {
+    "ranked": [
+      {
+        "late": 283,
+        "n": 851,
+        "pct": 33.25499412455934,
+        "queue": "Network"
+      },
+      {
+        "late": 233,
+        "n": 1132,
+        "pct": 20.58303886925795,
+        "queue": "Devices"
+      },
+      {
+        "late": 166,
+        "n": 1893,
+        "pct": 8.769149498151082,
+        "queue": "Access"
+      }
+    ],
+    "small": [
+      {
+        "late": 49,
+        "n": 100,
+        "pct": 49.0,
+        "queue": "Video"
+      }
+    ]
+  },
+  "P2": [
+    {
+      "dailyMin": 335.4835164835165,
+      "days": 91,
+      "minutes": 30529,
+      "n": 1706,
+      "peak": 584,
+      "shift": "Middle"
+    },
+    {
+      "dailyMin": 299.9010989010989,
+      "days": 91,
+      "minutes": 27291,
+      "n": 1504,
+      "peak": 716,
+      "shift": "Early"
+    },
+    {
+      "dailyMin": 155.7912087912088,
+      "days": 91,
+      "minutes": 14177,
+      "n": 766,
+      "peak": 345,
+      "shift": "Late"
+    }
+  ],
+  "late": 731,
+  "reconciliation": "PASS",
+  "tickets": 3976,
+  "workMin": 71997
+}

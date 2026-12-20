@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "A",
+    "name": "Access"
+  },
+  {
+    "_id": "D",
+    "name": "Devices"
+  },
+  {
+    "_id": "N",
+    "name": "Network"
+  },
+  {
+    "_id": "V",
+    "name": "Video"
+  }
+]
